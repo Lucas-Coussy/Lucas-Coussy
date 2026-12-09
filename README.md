@@ -3,14 +3,14 @@
   <img src="./image/ascii-art.png" alt="ASCII art of a gothic clock tower" width="100%"/>
 </p>
  
-<h1 align="center">Hi, I'm Lucas Coussy</h1>
+<h1 align="center">Hey there, I'm Lucas Coussy</h1>
 
 ### A Master Graduate in Applied Mathematics and Statistics
  
 I'm passionate about Data-Science, Games and Books.
-- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**.
-- I've recently finished BloodBorne.
-- I'm currently reading Lord of the mysteries.
+- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**, the thing is not working right now but I'm hoping increasing the numbre of neurones in my Sparse Auto Encoder will solve this (crossing fingers).
+- I've recently finished BloodBorne (Oh god, I understand why everyone seems to love this game, the gameplay, the atmosphere, the lore are all top tiers).
+- I'm currently reading Lord of the mysteries (Yeah I played BloodBorne because I was hyped by LoTM).
 
  
 <br>
@@ -24,7 +24,7 @@ I'm passionate about Data-Science, Games and Books.
 </div>
 <hr>
 
-## Languages and Tools
+## Languages and  
 
 <br>
 
@@ -40,9 +40,9 @@ I'm passionate about Data-Science, Games and Books.
 <br>
 
 <div align="center">
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=Lucas-Coussy&theme=transparent&count_private=true&show_icons=true&rank_icon=github&locale=en" alt="Lucas-Coussy's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lucas-Coussy&layout=compact&hide=jupyter%20notebook,purebasic&theme=dark_github&card_width=390" alt="Lucas-Coussy's Most used Languages" />
   <img width="390" src="https://streak-stats.demolab.com?user=Lucas-Coussy&theme=transparent&count_private=true&border_radius=10&locale=en" alt="Lucas-Coussy's GitHub Streak" />
-  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-Coussy&theme=transparent&layout=donut&hide=css&langs_count=8&border_radius=10&locale=en" alt="Lucas-Coussy's Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/pin?username=Lucas-Coussy&repo=Hand_Detection_and_Classification&theme=dark_github_repocard&card_width=390" alt="Lucas-Coussy's Latest Updated repo" />
 </div>
 
 <hr>
