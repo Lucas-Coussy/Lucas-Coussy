@@ -8,9 +8,10 @@
 ### A Master Graduate in Applied Mathematics and Statistics
  
 I'm passionate about Data-Science, Games and Books.
-- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**, the thing is not working right now but I'm hoping increasing the numbre of neurones in my Sparse Auto Encoder will solve this (crossing fingers).
+- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**, the thing is in pretty good progress, I'm figuring which layer gives the cleaner primitives (or subconcept) for interpretation.
 - I've recently finished BloodBorne (Oh god, I understand why everyone seems to love this game, the gameplay, the atmosphere, the lore are all top tiers).
 - I'm currently reading Lord of the mysteries (Yeah I played BloodBorne because I was hyped by LoTM).
+- I'm also considering how to improve this readme (adding dynamic stuff and all).
 
  
 <br>
