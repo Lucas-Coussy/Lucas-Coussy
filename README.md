@@ -8,7 +8,9 @@
 ### A Master Graduate in Applied Mathematics and Statistics
  
 I'm passionate about Data-Science, Games and Books.
-- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**, the thing is in pretty good progress, I'm figuring which layer gives the cleaner primitives (or subconcept) for interpretation.
+- I'm currently working on using **SAE** to distillate explanable knowledge from a **VLM**, the thing is ... progressing more or less, I mean I've tried several layers for my SAE to find which one offer the cleanest primitives/subconcept (What I'm trying to get is cross-class primitives such as noses (for all species), wheel (all vehicles)), but it either gave class-specific features (e.g primitives such as zebra's stripes or human's hair) or multisemantic ones (e.g neurones that activate for leg, house, clock which seems unrelated).
+Training takes a fair amount of time too, around 8 hours per training (if only I had more VRAM).
+- I'm also working on a Hand Detection and Classification project that would allow to control a game with hand signs.
 - I've recently finished BloodBorne (Oh god, I understand why everyone seems to love this game, the gameplay, the atmosphere, the lore are all top tiers).
 - I'm currently reading Lord of the mysteries (Yeah I played BloodBorne because I was hyped by LoTM).
 - I'm also considering how to improve this readme (adding dynamic stuff and all).
